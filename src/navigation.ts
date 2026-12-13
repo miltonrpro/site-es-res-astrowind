@@ -38,7 +38,15 @@ export const headerData = {
       ],
     },
   ],
-  actions: [{ text: 'Chamar no WhatsApp', href: whatsapp, target: '_blank' }],
+  actions: [
+    {
+      text: 'Chamar no WhatsApp',
+      href: whatsapp,
+      target: '_blank',
+      variant: 'primary' as const,
+      class: 'bg-[#15803d] border-[#15803d] hover:bg-[#166534] hover:border-[#166534] text-white',
+    },
+  ],
 };
 
 export const footerData = {

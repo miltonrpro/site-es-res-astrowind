@@ -47,10 +47,10 @@ const structuredData = [
 <Layout metadata={metadata}>
   <StructuredData slot="head" schema={structuredData} />
   <Fragment slot="announcement"></Fragment>
-  <Header slot="header" {...headerData} isSticky />
+  <Header slot="header" {...headerData} isSticky isDark />
 
   <Hero
-    tagline="Milton Ramos | Atendimento rápido no Gonzaga, Boqueirão, Ponta da Praia e região."
+    tagline='<span class="text-[#ffd147]">Milton Ramos | Atendimento rápido no Gonzaga, Boqueirão, Ponta da Praia e região.</span>'
     image={{
       src: '~/assets/images/eletricista/milton-ramos-eletricista-santos.jpg',
       alt: 'Milton Ramos, eletricista em Santos - SP',
@@ -91,6 +91,7 @@ const structuredData = [
   <Content
     id="manutencao"
     isDark
+    classes={{ headline: { title: 'text-4xl md:text-5xl font-bold tracking-tighter mb-4 font-heading text-white' } }}
     title="Instalação e Manutenção Técnica em Santos"
     image={{
       src: '~/assets/images/eletricista/eletricista-quadro-disjuntores.jpg',
@@ -241,6 +242,10 @@ const structuredData = [
 
   <Content
     isAfterContent
+    image={{
+      src: '~/assets/images/eletricista/fuga-de-corrente-caixa-de-passagem.jpg',
+      alt: 'Medição e inspeção de fiação para diagnóstico de fuga de energia em Santos',
+    }}
     items={[
       {
         title: 'Medição com Multímetro e Alicate Amperímetro',
@@ -282,7 +287,7 @@ const structuredData = [
     testimonials={[
       {
         testimonial:
-          '“Excelente profissional. Identificou rapidamente o problema que fazia o disjuntor desarmar e resolveu tudo com muita organização.”',
+          'Excelente profissional. Identificou rapidamente o problema que fazia o disjuntor desarmar e resolveu tudo com muita organização.',
         name: 'Mariana S.',
         job: 'Gonzaga, Santos – SP · Avaliação no Google',
         image: {
@@ -293,7 +298,7 @@ const structuredData = [
       },
       {
         testimonial:
-          '“Fiz a conversão das tomadas do meu apartamento novo de 220v para 110v. Serviço limpo, dentro do prazo e muito técnico.”',
+          'Fiz a conversão das tomadas do meu apartamento novo de 220v para 110v. Serviço limpo, dentro do prazo e muito técnico.',
         name: 'Carlos R.',
         job: 'Ponta da Praia, Santos – SP · Avaliação no Google',
         image: {
@@ -303,7 +308,7 @@ const structuredData = [
         rating: 5,
       },
       {
-        testimonial: '“Ótimo profissional, instalou meu ventilador de teto, recomendo!!!”',
+        testimonial: 'Ótimo profissional, instalou meu ventilador de teto, recomendo!!!',
         name: 'Caroline Espindola',
         job: 'Embaré, Santos – SP · Avaliação no Google',
         image: {
@@ -317,6 +322,10 @@ const structuredData = [
 
   <Steps
     title="Como Agendar o Atendimento"
+    image={{
+      src: '~/assets/images/eletricista/eletricista-quadro-disjuntores.jpg',
+      alt: 'Eletricista trabalhando em quadro de disjuntores em Santos',
+    }}
     subtitle="4 passos simples"
     items={[
       {

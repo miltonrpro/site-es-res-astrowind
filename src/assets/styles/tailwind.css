@@ -86,6 +86,32 @@
   box-shadow: none;
 }
 
+/* Cabeçalho escuro (piloto eletricista): fundo azul-marinho sólido sempre,
+   texto claro sobre o hero e ao rolar; dropdown desktop mantém texto escuro. */
+#header.dark > div:first-child,
+#header.dark.scroll > div:first-child {
+  background-color: #112d5b;
+}
+#header.dark.expanded {
+  background-color: #112d5b;
+}
+#header.dark nav a,
+#header.dark nav button {
+  color: #fff;
+}
+#header.dark nav a:hover,
+#header.dark nav button:hover {
+  color: #ffd147;
+}
+@media (width >= 64rem) {
+  #header.dark .dropdown-menu a {
+    color: rgb(16 16 16);
+  }
+  #header.dark .dropdown-menu a:hover {
+    color: var(--aw-color-primary);
+  }
+}
+
 #header.expanded nav {
   position: fixed;
   top: 70px;
