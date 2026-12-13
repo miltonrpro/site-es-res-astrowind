@@ -1,0 +1,68 @@
+site:
+  name: Eletricista Residencial em Santos
+  site: 'https://eletricistaemsantos-astro.pages.dev'
+  base: '/'
+  trailingSlash: false
+
+# Default SEO metadata
+metadata:
+  title:
+    default: Eletricista Residencial em Santos
+    template: '%s — Eletricista Residencial em Santos'
+  description: 'Eletricista residencial em Santos com Milton Ramos (+30 anos). Troca de voltagem 220V para 127V, chuveiros, ventiladores e fuga de energia conforme a NBR 5410.'
+  robots:
+    index: true
+    follow: true
+  openGraph:
+    site_name: Eletricista Residencial em Santos
+    images:
+      - url: '~/assets/images/eletricista/milton-ramos-eletricista-santos.jpg'
+        width: 720
+        height: 720
+    type: website
+  twitter:
+    cardType: summary_large_image
+
+i18n:
+  language: pt-BR
+  textDirection: ltr
+
+apps:
+  blog:
+    isEnabled: false
+    postsPerPage: 8
+
+    post:
+      isEnabled: false
+      permalink: '/%slug%'
+      robots:
+        index: true
+
+    list:
+      isEnabled: false
+      pathname: 'blog'
+      robots:
+        index: true
+
+    category:
+      isEnabled: false
+      pathname: 'category'
+      robots:
+        index: true
+
+    tag:
+      isEnabled: false
+      pathname: 'tag'
+      robots:
+        index: false
+
+    isRelatedPostsEnabled: false
+    relatedPostsCount: 4
+
+analytics:
+  vendors:
+    googleAnalytics:
+      id: null
+
+ui:
+  theme: 'light:only'

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eletricistaemsantos-astro.pages.dev/sitemap-index.xml
